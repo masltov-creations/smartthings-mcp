@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/masltov-creations-smartthings-mcp-badge.png)](https://mseep.ai/app/masltov-creations-smartthings-mcp)
+
 # SmartThings MCP
 
 *And now for something completely automated.*
